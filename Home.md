@@ -4,6 +4,8 @@ Welcome to the code-debug wiki!
 # 制定计划
 三步走
 1 语言：继续巩固rust基础，还有type scrpit 动手切入
+第一阶段 https://course.rs/basic/trait/trait.html
+
 2 熟悉插件的使用
 3 熟悉作者的代码
 
