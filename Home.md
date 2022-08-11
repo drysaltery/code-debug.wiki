@@ -19,6 +19,13 @@ core::option::Option<core::cell::RefMut<os::task::processor::Processor>>::as_mut
 648	/rustc/9a7b7d5e50ab0b59c6d349bbf005680a7c880e98/library/core/src/option.rs: 没有那个文件或目录.
 
 
+## more 文档解读
+```出于某些原因，我们全程使用 release 模式进行构建。为了正常进行调试，请确认各项目（如 os , user 和 easy-fs ）的 Cargo.toml 中包含如下配置：
+
+[profile.release]
+debug = true
+此外，参考 os/Makefile ，还可以先打开一个终端页面 make gdbserver 启动 QEMU ，
+此后另开一个终端页面在同目录下 make gdbclient 将 GDB 客户端连接到 QEMU 进行调试。我们推荐使用 gdb-dashboard 插件，可以大大提升调试体验```
 
 
 ## gdb参考
